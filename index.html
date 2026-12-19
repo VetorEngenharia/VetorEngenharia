@@ -4,28 +4,84 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Vetor Engenharia Elétrica e Automação</title>
-  <meta name="description" content="Energia para transformar. Tecnologia para avançar. Soluções em engenharia elétrica, automação, energia solar fotovoltaica, subestações e SPDA em Guaporé - RS." />
+  <meta
+    name="description"
+    content="Vetor Engenharia Elétrica e Automação — Projetos elétricos, automação, energia solar fotovoltaica, laudos e SPDA em Guaporé, RS. Energia para transformar. Tecnologia para avançar."
+  />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
   <link rel="stylesheet" href="assets/css/style.css" />
+  <style>
+    /* Ajustes de arejamento e proporção da logomarca oficial conforme Brand Book */
+    .brand-logo-img {
+      height: 44px;
+      width: auto;
+      display: block;
+      object-fit: contain;
+    }
+
+    .hero-logo-img {
+      width: 100%;
+      max-width: 240px;
+      height: auto;
+      display: block;
+      margin-bottom: 20px;
+      object-fit: contain;
+    }
+
+    .about-logo-box {
+      display: flex;
+      justify-content: center;
+      padding: 20px;
+      background: var(--white);
+      border: 1px solid var(--gray-200);
+      border-radius: var(--radius);
+      margin-bottom: 16px;
+    }
+
+    .about-logo-img {
+      width: 100%;
+      max-width: 220px;
+      height: auto;
+      display: block;
+      object-fit: contain;
+    }
+
+    @media (max-width: 640px) {
+      .brand-logo-img {
+        height: 36px;
+      }
+
+      .vector-card {
+        padding: 36px 24px;
+        min-height: 240px;
+      }
+    }
+  </style>
 </head>
 <body>
-  <header class="header" id="topo">
+  <!-- Cabeçalho -->
+  <header class="header">
     <div class="container header-content">
-      <a href="#topo" class="brand" aria-label="Vetor Engenharia Elétrica e Automação">
-        <span class="brand-symbol" aria-hidden="true">
-          <svg width="28" height="28" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path d="M4 6L28 16L4 26L10 16L4 6Z" fill="currentColor"/>
-          </svg>
-        </span>
-        <span class="brand-text">
-          <strong>VETOR</strong>
-          <small>engenharia elétrica e automação</small>
-        </span>
+      <a href="#inicio" class="brand" aria-label="Vetor Engenharia Elétrica e Automação - Início">
+        <img
+          src="assets/img/Logo Vetor - black.jpeg"
+          alt="Logo Vetor Engenharia Elétrica e Automação"
+          class="brand-logo-img"
+        />
       </a>
 
-      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Abrir menu"
+        aria-expanded="false"
+        aria-controls="navMenu"
+      >
         <span></span>
         <span></span>
         <span></span>
@@ -35,194 +91,293 @@
         <a href="#sobre">Sobre</a>
         <a href="#servicos">Serviços</a>
         <a href="#diferenciais">Diferenciais</a>
-        <a href="#contato" class="btn btn-sm">Fale Conosco</a>
+        <a href="#contato" class="btn btn-sm">Solicitar orçamento</a>
       </nav>
     </div>
   </header>
 
   <main>
-    <section class="hero">
+    <!-- Hero -->
+    <section class="hero" id="inicio">
       <div class="container hero-grid">
-        <div class="hero-content">
-          <p class="eyebrow"><span class="chevron">&gt;&gt;&gt;</span> Guaporé &bull; Rio Grande do Sul</p>
-          <h1>Energia para transformar.<br />Tecnologia para avançar.</h1>
+        <div>
+          <p class="eyebrow">
+            <span class="chevron" aria-hidden="true">&gt;&gt;&gt;</span>
+            Engenharia Elétrica e Automação
+          </p>
+          <h1>Energia para transformar. Tecnologia para avançar.</h1>
           <p class="hero-subtitle">
-            Unimos engenharia, precisão e tecnologia para desenvolver projetos elétricos,
-            sistemas de automação, energia solar fotovoltaica e soluções seguras sob medida.
+            Unimos engenharia, precisão e tecnologia para criar soluções elétricas e de
+            automação inteligentes, seguras e eficientes em Guaporé e região.
           </p>
           <div class="hero-actions">
-            <a href="https://wa.me/5554999163244?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20com%20a%20Vetor%20Engenharia." target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-              Solicitar Orçamento
-            </a>
-            <a href="#servicos" class="btn btn-outline">Conhecer Serviços</a>
+            <a href="#contato" class="btn btn-primary">Falar no WhatsApp</a>
+            <a href="#servicos" class="btn btn-outline">Conhecer serviços</a>
           </div>
         </div>
-        <div class="hero-visual" aria-hidden="true">
-          <div class="vector-card">
-            <div class="vector-lines"></div>
-            <div class="vector-mark">
-              <span class="big-chevron">&gt;&gt;&gt;</span>
-              <p>Precisão Técnica<br />&amp; Conformidade</p>
+
+        <div class="vector-card" aria-label="Identidade visual Vetor Engenharia">
+          <div class="vector-lines" aria-hidden="true"></div>
+          <div class="vector-mark">
+            <img
+              src="assets/img/Logo Vetor - black.jpeg"
+              alt="Vetor Engenharia Elétrica e Automação"
+              class="hero-logo-img"
+            />
+            <span class="big-chevron" aria-hidden="true">&gt;&gt;&gt;</span>
+            <p>Precisão, segurança e tecnologia sob demanda para o seu projeto.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre -->
+    <section class="section section-light" id="sobre">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">
+            <span class="chevron" aria-hidden="true">&gt;&gt;&gt;</span>
+            Manifesto e atuação
+          </p>
+          <h2>Soluções personalizadas, do projeto à execução</h2>
+        </div>
+
+        <div class="about-grid">
+          <div>
+            <p>
+              Acreditamos na energia que transforma ideias em soluções, desafios em oportunidades
+              e projetos em resultados. Unimos engenharia, precisão e tecnologia para criar
+              caminhos mais inteligentes, seguros e eficientes, sempre olhando para o que vem pela
+              frente.
+            </p>
+            <br />
+            <p>
+              É assim que seguimos em frente: com atenção a cada projeto, entendendo necessidades
+              específicas e desenvolvendo soluções personalizadas, sob demanda, que transformam
+              energia e tecnologia em resultados sólidos para quem confia em nosso trabalho.
+            </p>
+          </div>
+
+          <div>
+            <div class="about-logo-box">
+              <img
+                src="assets/img/Logo com fundo branco PNG - maior.png"
+                alt="Logo Vetor Engenharia Elétrica e Automação - Fundo branco"
+                class="about-logo-img"
+              />
+            </div>
+            <div class="rt-card">
+              <span class="rt-label">Responsável Técnico</span>
+              <strong>Eng. Juliano Elbri Pergher</strong>
+              <span>Engenharia Elétrica • CREA/RS</span>
+              <span>Guaporé, RS</span>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section section-light" id="sobre">
-      <div class="container">
-        <div class="section-header">
-          <p class="eyebrow"><span class="chevron">&gt;&gt;&gt;</span> Sobre a Vetor</p>
-          <h2>Engenharia orientada a resultados</h2>
-        </div>
-        <div class="about-grid">
-          <p>
-            A <strong>Vetor Engenharia Elétrica e Automação</strong> atua com foco em segurança,
-            eficiência energética e rigor normativo. Cada projeto é dimensionado com precisão técnica,
-            transformando desafios elétricos e de automação em soluções confiáveis e duradouras.
-          </p>
-          <div class="rt-card">
-            <span class="rt-label">Responsável Técnico</span>
-            <strong>Eng. Eletricista Juliano Elbri Pergher</strong>
-            <span>CREA/RS 263981</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
+    <!-- Serviços -->
     <section class="section section-dark" id="servicos">
       <div class="container">
         <div class="section-header">
-          <p class="eyebrow"><span class="chevron">&gt;&gt;&gt;</span> Nossas Soluções</p>
-          <h2>Serviços Especializados</h2>
+          <p class="eyebrow">
+            <span class="chevron" aria-hidden="true">&gt;&gt;&gt;</span>
+            Áreas de atuação
+          </p>
+          <h2>Serviços de engenharia elétrica e automação</h2>
         </div>
 
         <div class="cards-grid">
           <article class="card">
             <span class="card-index">&gt;&gt;&gt; 01</span>
             <h3>Projetos Elétricos</h3>
-            <p>Projetos residenciais, comerciais e industriais completos em conformidade com a ABNT NBR 5410.</p>
+            <p>
+              Elaboração e dimensionamento de instalações elétricas residenciais, comerciais e
+              industriais conforme ABNT NBR 5410 e normas das concessionárias.
+            </p>
           </article>
 
           <article class="card">
             <span class="card-index">&gt;&gt;&gt; 02</span>
             <h3>Energia Solar Fotovoltaica</h3>
-            <p>Dimensionamento, análise de sombreamento e homologação de geração distribuída junto às concessionárias.</p>
+            <p>
+              Dimensionamento, modelagem 3D de sombreamento e homologação completa de sistemas de
+              micro e minigeração distribuída junto à concessionária.
+            </p>
           </article>
 
           <article class="card">
             <span class="card-index">&gt;&gt;&gt; 03</span>
-            <h3>Automação</h3>
-            <p>Automação residencial, rural e industrial com acionamentos inteligentes, sensores e controle remoto.</p>
+            <h3>Automação e Controle</h3>
+            <p>
+              Acionamentos inteligentes, temporizadores, integração Wi-Fi, fechaduras elétricas e
+              painéis de comando para residências, propriedades rurais e empresas.
+            </p>
           </article>
 
           <article class="card">
             <span class="card-index">&gt;&gt;&gt; 04</span>
-            <h3>Subestações e Entradas</h3>
-            <p>Projetos de subestações de média tensão e entradas de energia em baixa tensão com aprovação técnica.</p>
+            <h3>Retrofit e Adequações</h3>
+            <p>
+              Reforma e atualização de quadros de distribuição, cabeamento, disjuntores, IDR, DPS e
+              sistemas de aterramento para máxima segurança.
+            </p>
           </article>
 
           <article class="card">
             <span class="card-index">&gt;&gt;&gt; 05</span>
-            <h3>SPDA e Aterramento</h3>
-            <p>Análise de risco e dimensionamento de sistemas de proteção contra descargas atmosféricas (NBR 5419).</p>
+            <h3>Análise de Risco e SPDA</h3>
+            <p>
+              Análise de risco e dimensionamento de proteção contra descargas atmosféricas
+              seguindo as diretrizes técnicas da ABNT NBR 5419.
+            </p>
           </article>
 
           <article class="card">
             <span class="card-index">&gt;&gt;&gt; 06</span>
-            <h3>Quadros e Instalações</h3>
-            <p>Montagem de quadros de distribuição e comando, reformas elétricas e adequações de segurança.</p>
+            <h3>Laudos e Consultoria Técnica</h3>
+            <p>
+              Vistorias, diagnósticos de instalações, estudo de queda de tensão, eficiência
+              energética e emissão de ART para regularização.
+            </p>
           </article>
         </div>
       </div>
     </section>
 
+    <!-- Diferenciais -->
     <section class="section section-light" id="diferenciais">
       <div class="container">
         <div class="section-header">
-          <p class="eyebrow"><span class="chevron">&gt;&gt;&gt;</span> Por que a Vetor?</p>
-          <h2>Compromisso em cada etapa</h2>
+          <p class="eyebrow">
+            <span class="chevron" aria-hidden="true">&gt;&gt;&gt;</span>
+            Por que a Vetor
+          </p>
+          <h2>Compromisso técnico em cada detalhe</h2>
         </div>
 
         <ul class="features-list">
           <li>
-            <span class="chevron">&gt;&gt;&gt;</span>
+            <span class="chevron" aria-hidden="true">&gt;&gt;&gt;</span>
             <div>
-              <strong>Rigor Normativo</strong>
-              <p>Todos os projetos e execuções seguem rigorosamente as normas técnicas brasileiras e exigências das concessionárias.</p>
+              <strong>Conformidade Normativa</strong>
+              <p>
+                Projetos e execuções baseados rigorosamente nas normas ABNT vigentes e nos padrões
+                técnicos das concessionárias de energia.
+              </p>
             </div>
           </li>
+
           <li>
-            <span class="chevron">&gt;&gt;&gt;</span>
+            <span class="chevron" aria-hidden="true">&gt;&gt;&gt;</span>
             <div>
-              <strong>Atendimento Direto</strong>
-              <p>Acompanhamento próximo do levantamento em campo à entrega final e emissão de ART.</p>
+              <strong>Soluções Sob Demanda</strong>
+              <p>
+                Cada projeto é dimensionado para a realidade técnica do local, equilibrando
+                desempenho, segurança e viabilidade.
+              </p>
             </div>
           </li>
+
           <li>
-            <span class="chevron">&gt;&gt;&gt;</span>
+            <span class="chevron" aria-hidden="true">&gt;&gt;&gt;</span>
             <div>
-              <strong>Soluções Sob Medida</strong>
-              <p>Dimensionamento otimizado para segurança, economia de energia e viabilidade de execução.</p>
+              <strong>Clareza e Atendimento Direto</strong>
+              <p>
+                Comunicação transparente do levantamento inicial ao comissionamento, com orçamento
+                detalhado e acompanhamento responsável.
+              </p>
             </div>
           </li>
         </ul>
       </div>
     </section>
 
+    <!-- Contato -->
     <section class="section section-dark" id="contato">
       <div class="container contact-grid">
         <div>
-          <p class="eyebrow"><span class="chevron">&gt;&gt;&gt;</span> Contato</p>
-          <h2>Vamos tirar seu projeto do papel?</h2>
+          <p class="eyebrow">
+            <span class="chevron" aria-hidden="true">&gt;&gt;&gt;</span>
+            Contato
+          </p>
+          <h2>Vamos tirar o seu projeto do papel?</h2>
           <p class="contact-desc">
-            Entre em contato para solicitar um orçamento, tirar dúvidas técnicas ou agendar uma visita.
+            Envie os detalhes da sua necessidade pelo formulário ao lado ou fale diretamente pelos
+            nossos canais de atendimento.
           </p>
 
           <div class="contact-info">
-            <a href="https://wa.me/5554999163244" target="_blank" rel="noopener noreferrer" class="contact-item">
-              <span class="chevron">&gt;&gt;&gt;</span>
-              <span><strong>WhatsApp:</strong> (54) 99916-3244</span>
+            <a
+              class="contact-item"
+              href="https://wa.me/5554999163244"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span class="chevron" aria-hidden="true">&gt;&gt;&gt;</span>
+              <span>WhatsApp / Telefone: (54) 99916-3244</span>
             </a>
-            <a href="mailto:vetor.eletrica.automacao@gmail.com" class="contact-item">
-              <span class="chevron">&gt;&gt;&gt;</span>
-              <span><strong>E-mail:</strong> vetor.eletrica.automacao@gmail.com</span>
+
+            <a class="contact-item" href="mailto:vetor.eletrica.automacao@gmail.com">
+              <span class="chevron" aria-hidden="true">&gt;&gt;&gt;</span>
+              <span>vetor.eletrica.automacao@gmail.com</span>
             </a>
+
             <div class="contact-item">
-              <span class="chevron">&gt;&gt;&gt;</span>
-              <span><strong>Atuação:</strong> Guaporé - RS e região</span>
+              <span class="chevron" aria-hidden="true">&gt;&gt;&gt;</span>
+              <span>Guaporé, RS — Atendimento regional</span>
             </div>
           </div>
         </div>
 
         <form class="contact-form" id="contactForm">
-          <h3>Envie uma mensagem rápida</h3>
-          <label for="nome">Nome</label>
-          <input type="text" id="nome" name="nome" placeholder="Seu nome" required />
+          <h3>Solicitar orçamento</h3>
 
-          <label for="servico">Tipo de Serviço</label>
-          <select id="servico" name="servico">
+          <label for="nome">Seu nome</label>
+          <input
+            type="text"
+            id="nome"
+            name="nome"
+            placeholder="Ex.: Maria Silva"
+            required
+          />
+
+          <label for="servico">Tipo de serviço</label>
+          <select id="servico" name="servico" required>
             <option value="Projeto Elétrico">Projeto Elétrico</option>
             <option value="Energia Solar Fotovoltaica">Energia Solar Fotovoltaica</option>
-            <option value="Automação">Automação</option>
-            <option value="Subestação / Entrada de Energia">Subestação / Entrada de Energia</option>
-            <option value="SPDA / Aterramento">SPDA / Aterramento</option>
-            <option value="Instalação / Reforma Elétrica">Instalação / Reforma Elétrica</option>
+            <option value="Automação e Controle">Automação e Controle</option>
+            <option value="Retrofit e Adequação Elétrica">Retrofit e Adequação Elétrica</option>
+            <option value="Análise de Risco e SPDA">Análise de Risco e SPDA</option>
+            <option value="Laudo / Consultoria Técnica">Laudo / Consultoria Técnica</option>
           </select>
 
-          <label for="mensagem">Detalhes</label>
-          <textarea id="mensagem" name="mensagem" rows="4" placeholder="Conte brevemente o que você precisa..." required></textarea>
+          <label for="mensagem">Detalhes do projeto</label>
+          <textarea
+            id="mensagem"
+            name="mensagem"
+            rows="4"
+            placeholder="Conte rapidamente o que você precisa..."
+            required
+          ></textarea>
 
-          <button type="submit" class="btn btn-primary btn-block">Enviar pelo WhatsApp &gt;&gt;&gt;</button>
+          <button type="submit" class="btn btn-primary btn-block">
+            Enviar pelo WhatsApp &gt;&gt;&gt;
+          </button>
         </form>
       </div>
     </section>
   </main>
 
+  <!-- Rodapé -->
   <footer class="footer">
     <div class="container footer-content">
-      <p>&copy; <span id="year"></span> <strong>Vetor Engenharia Elétrica e Automação</strong>. Todos os direitos reservados.</p>
-      <p class="footer-meta">Eng. Juliano Elbri Pergher &bull; CREA/RS 263981</p>
+      <p>
+        &copy; <span id="year"></span> <strong>Vetor Engenharia Elétrica e Automação</strong>.
+        Todos os direitos reservados.
+      </p>
+      <p>Energia para transformar. Tecnologia para avançar.</p>
     </div>
   </footer>
 
