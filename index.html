@@ -1,316 +1,369 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Vetor Engenharia Elétrica e Automação</title>
-  <meta name="description" content="Soluções em Engenharia Elétrica e Automação com precisão, segurança e conformidade técnica. Energia para transformar. Tecnologia para avançar.">
-  <link rel="stylesheet" href="css/style.css">
+  <meta name="description" content="Projetos elétricos normatizados, automação residencial e industrial, SPDA e execução técnica em Guaporé e região." />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <!-- Cabeçalho -->
   <header class="header">
     <div class="container header-content">
       <a href="#inicio" class="brand" aria-label="Vetor Engenharia Elétrica e Automação">
-        <img src="img/logo-vetor.jpeg" alt="Vetor Engenharia Elétrica e Automação" class="brand-logo">
+        <img src="Logo Vetor - black.jpeg" alt="Vetor Engenharia Elétrica e Automação" class="brand-logo" />
       </a>
 
-      <button class="menu-toggle" type="button" aria-label="Abrir menu">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
-
-      <nav class="nav">
-        <a href="#manifesto">Manifesto</a>
+      <nav class="nav" id="main-nav" aria-label="Navegação principal">
+        <a href="#sobre">Sobre</a>
         <a href="#servicos">Serviços</a>
-        <a href="#obras">Obras</a>
         <a href="#diferenciais">Diferenciais</a>
-        <a href="#orcamento" class="btn btn-sm">Solicitar Orçamento</a>
+        <a href="#obras">Obras</a>
+        <a href="#contato">Contato</a>
+        <a href="#contato" class="btn btn-sm header-cta">Solicitar Orçamento</a>
       </nav>
+
+      <div class="header-mobile-actions">
+        <a href="#contato" class="btn btn-sm">Orçamento</a>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="main-nav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
     </div>
   </header>
 
   <main id="inicio">
+    <!-- Hero -->
     <section class="hero">
       <div class="container hero-grid">
         <div>
-          <span class="eyebrow"><span class="chevron">&gt;&gt;&gt;</span> Engenharia Elétrica &amp; Automação</span>
+          <div class="eyebrow">
+            <span class="chevron">&gt;&gt;&gt;</span>
+            <span>ENGENHARIA ELÉTRICA &amp; AUTOMAÇÃO</span>
+          </div>
           <h1>Energia para transformar. Tecnologia para avançar.</h1>
           <p class="hero-subtitle">
-            Projetos elétricos, automação residencial, comercial, rural e industrial, cercas elétricas e adequações técnicas com rigor normativo e execução precisa.
+            Projetos elétricos normatizados, automação residencial e industrial, SPDA e execução técnica com precisão e responsabilidade profissional.
           </p>
           <div class="hero-actions">
-            <a href="#orcamento" class="btn btn-primary">Solicitar Orçamento</a>
+            <a href="#contato" class="btn btn-primary">Solicitar Orçamento</a>
             <a href="#obras" class="btn btn-outline">Ver Obras Realizadas</a>
           </div>
         </div>
 
-        <aside class="vector-card" aria-label="Identidade Vetor Engenharia">
+        <div class="vector-card">
           <div class="vector-lines"></div>
           <div class="vector-mark">
-            <img src="img/logo-vetor.jpeg" alt="Vetor Engenharia Elétrica e Automação" class="hero-brand-logo">
+            <a id="hero-instagram-link" href="#contato" target="_blank" rel="noopener noreferrer" class="hero-logo-box" aria-label="Instagram oficial da Vetor Engenharia Elétrica e Automação">
+              <img src="Logo Vetor - black.jpeg" alt="Logomarca Vetor Engenharia Elétrica e Automação" class="hero-brand-logo" />
+            </a>
             <div class="vector-caption">
               <span class="big-chevron">&gt;&gt;&gt;</span>
-              <p>Direção, precisão técnica e tecnologia aplicada a cada projeto.</p>
+              <p>Direção, precisão e confiabilidade técnica em cada projeto executado.</p>
             </div>
           </div>
-        </aside>
+        </div>
       </div>
     </section>
 
-    <section id="manifesto" class="section section-light">
+    <!-- Faixa de Quatro Dados de Autoridade -->
+    <section class="authority-strip" aria-label="Indicadores de autoridade técnica">
+      <div class="container authority-grid">
+        <div class="authority-item">
+          <span class="authority-kicker">REGISTRO PROFISSIONAL</span>
+          <strong class="authority-value">CREA-RS Ativo</strong>
+          <span class="authority-label">Eng. Eletricista Juliano Elbri Pergher com emissão de ART.</span>
+        </div>
+        <div class="authority-item">
+          <span class="authority-kicker">CONFORMIDADE TÉCNICA</span>
+          <strong class="authority-value">100% Normatizado</strong>
+          <span class="authority-label">Projetos e laudos sob ABNT NBR 5410, NBR 5419 e NR-10.</span>
+        </div>
+        <div class="authority-item">
+          <span class="authority-kicker">ATENDIMENTO REGIONAL</span>
+          <strong class="authority-value">Guaporé &amp; Região</strong>
+          <span class="authority-label">Atuação ágil em obras residenciais, comerciais e rurais.</span>
+        </div>
+        <div class="authority-item">
+          <span class="authority-kicker">PRECISÃO EXECUTIVA</span>
+          <strong class="authority-value">Orçamento Direto</strong>
+          <span class="authority-label">Levantamento detalhado de materiais e escopo técnico claro.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Manifesto -->
+    <section class="section section-light">
       <div class="container">
         <div class="manifesto-box">
-          <span class="eyebrow"><span class="chevron">&gt;&gt;&gt;</span> Manifesto de Marca</span>
-          <h2>Energia para transformar. Tecnologia para avançar.</h2>
+          <div class="eyebrow">
+            <span class="chevron">&gt;&gt;&gt;</span>
+            <span>MANIFESTO DA MARCA</span>
+          </div>
+          <h2>Unimos engenharia, precisão e tecnologia para criar caminhos mais inteligentes e seguros.</h2>
           <p class="manifesto-text">
-            Acreditamos na energia que transforma ideias em soluções, desafios em oportunidades e projetos em resultados. Unimos engenharia, precisão e tecnologia para criar caminhos mais inteligentes, seguros e eficientes em cada instalação.
+            Acreditamos na energia que transforma ideias em soluções, desafios em oportunidades e projetos em resultados. Cada instalação é planejada para entregar eficiência energética, segurança operacional e confiabilidade duradoura.
           </p>
         </div>
       </div>
     </section>
 
-    <section class="section section-dark">
+    <!-- Sobre -->
+    <section id="sobre" class="section section-dark">
       <div class="container about-grid">
         <div>
-          <span class="eyebrow"><span class="chevron">&gt;&gt;&gt;</span> Sobre a Vetor</span>
-          <h2 style="font-size: clamp(1.8rem, 3vw, 2.4rem); font-weight: 800; margin-bottom: 16px;">Compromisso técnico do projeto à entrega</h2>
+          <div class="eyebrow">
+            <span class="chevron">&gt;&gt;&gt;</span>
+            <span>SOBRE A VETOR</span>
+          </div>
+          <h2>Engenharia aplicada com rigor técnico</h2>
           <p>
-            Atuamos em Guaporé e região com foco em engenharia elétrica e automação sob medida, garantindo dimensionamento correto, materiais confiáveis e execução alinhada às normas técnicas brasileiras.
+            A Vetor Engenharia Elétrica e Automação atua no desenvolvimento de projetos, instalações elétricas de baixa tensão, sistemas de proteção contra descargas atmosféricas (SPDA) e automação inteligente, garantindo conformidade integral com as normas brasileiras e emissão de Anotação de Responsabilidade Técnica (ART).
           </p>
         </div>
         <div class="rt-card">
-          <span class="rt-label">Responsabilidade Técnica</span>
-          <strong>Vetor Engenharia Elétrica e Automação</strong>
-          <span>Conformidade com NBR 5410, NBR 5419 e NR-10</span>
+          <span class="rt-label">Responsável Técnico</span>
+          <strong>Eng. Eletricista Juliano Elbri Pergher</strong>
+          <span>Registro ativo no CREA-RS</span>
         </div>
       </div>
     </section>
 
+    <!-- Serviços -->
     <section id="servicos" class="section section-light">
       <div class="container">
         <div class="section-header">
-          <span class="eyebrow"><span class="chevron">&gt;&gt;&gt;</span> Soluções</span>
-          <h2>Serviços Especializados</h2>
+          <div class="eyebrow">
+            <span class="chevron">&gt;&gt;&gt;</span>
+            <span>ESPECIALIDADES</span>
+          </div>
+          <h2>Soluções em Elétrica e Automação</h2>
         </div>
 
         <div class="cards-grid">
           <article class="card">
-            <span class="card-index">&gt;&gt;&gt; 01</span>
-            <h3>Instalações e Retrofits Elétricos</h3>
-            <p>Reforma completa de instalações residenciais, comerciais e industriais, quadros de distribuição, DPS, IDR e aterramento.</p>
+            <span class="card-index">01 &gt;&gt;&gt;</span>
+            <h3>Projetos Elétricos</h3>
+            <p>Dimensionamento residencial, comercial e predial em baixa tensão conforme ABNT NBR 5410, com memorial descritivo e ART.</p>
           </article>
 
           <article class="card">
-            <span class="card-index">&gt;&gt;&gt; 02</span>
-            <h3>Automação e Controle</h3>
-            <p>Acionamentos inteligentes via Wi-Fi, temporizadores, portões, fechaduras eletromagnéticas e integração de sistemas.</p>
+            <span class="card-index">02 &gt;&gt;&gt;</span>
+            <h3>Automação Inteligente</h3>
+            <p>Acionamentos remotos via Wi-Fi, temporizadores, controle de iluminação, portões e integração de dispositivos para conforto e eficiência.</p>
           </article>
 
           <article class="card">
-            <span class="card-index">&gt;&gt;&gt; 03</span>
-            <h3>Cercas Elétricas e Segurança Perimetral</h3>
-            <p>Dimensionamento e implantação de cercas elétricas rurais e urbanas com isoladores, cabos e aterramento técnico.</p>
-          </article>
-
-          <article class="card">
-            <span class="card-index">&gt;&gt;&gt; 04</span>
-            <h3>Projetos Elétricos e Laudos</h3>
-            <p>Elaboração de projetos executivos, dimensionamento de cargas, análise de queda de tensão e adequação normativa.</p>
-          </article>
-
-          <article class="card">
-            <span class="card-index">&gt;&gt;&gt; 05</span>
+            <span class="card-index">03 &gt;&gt;&gt;</span>
             <h3>SPDA e Aterramento</h3>
-            <p>Análise de risco e sistemas de proteção contra descargas atmosféricas e surtos elétricos.</p>
+            <p>Análise de risco, dimensionamento e execução de sistemas de proteção contra descargas atmosféricas conforme ABNT NBR 5419.</p>
           </article>
 
           <article class="card">
-            <span class="card-index">&gt;&gt;&gt; 06</span>
-            <h3>Manutenção Preventiva e Corretiva</h3>
-            <p>Diagnóstico técnico de falhas, balanceamento de fases e modernização de painéis elétricos.</p>
+            <span class="card-index">04 &gt;&gt;&gt;</span>
+            <h3>Quadros e Painéis</h3>
+            <p>Montagem, organização, balanceamento de cargas e proteção com disjuntores, IDR e DPS coordenados.</p>
+          </article>
+
+          <article class="card">
+            <span class="card-index">05 &gt;&gt;&gt;</span>
+            <h3>Segurança Perimetral</h3>
+            <p>Dimensionamento e instalação de cercas elétricas, sensores, iluminação externa e sistemas de monitoramento.</p>
+          </article>
+
+          <article class="card">
+            <span class="card-index">06 &gt;&gt;&gt;</span>
+            <h3>Laudos e Adequações</h3>
+            <p>Inspeções técnicas, adequação às normas NR-10 e emissão de laudos e ARTs de execução e manutenção.</p>
           </article>
         </div>
       </div>
     </section>
 
+    <!-- Diferenciais -->
     <section id="diferenciais" class="section section-dark">
       <div class="container">
         <div class="section-header">
-          <span class="eyebrow"><span class="chevron">&gt;&gt;&gt;</span> Por que escolher a Vetor</span>
-          <h2>Diferenciais Técnicos</h2>
+          <div class="eyebrow">
+            <span class="chevron">&gt;&gt;&gt;</span>
+            <span>POR QUE A VETOR</span>
+          </div>
+          <h2>Padrão Técnico em Cada Etapa</h2>
         </div>
 
         <ul class="features-list">
           <li>
             <span class="chevron">&gt;&gt;&gt;</span>
             <div>
-              <strong>Precisão no Dimensionamento</strong>
-              <p>Cálculo rigoroso de condutores, proteções e dispositivos conforme a carga e distância real da obra.</p>
+              <strong>Conformidade Normativa</strong>
+              <p>Dimensionamento rigoroso seguindo as diretrizes atualizadas da ABNT NBR 5410, NBR 5419 e NR-10.</p>
             </div>
           </li>
           <li>
             <span class="chevron">&gt;&gt;&gt;</span>
             <div>
-              <strong>Segurança e Normas Técnicas</strong>
-              <p>Execução limpa, identificada e protegida contra choques, sobrecargas e surtos atmosféricos.</p>
+              <strong>Transparência no Orçamento</strong>
+              <p>Propostas técnicas claras com discriminação de materiais, especificações e cronograma de execução.</p>
             </div>
           </li>
           <li>
             <span class="chevron">&gt;&gt;&gt;</span>
             <div>
-              <strong>Automação Sob Medida</strong>
-              <p>Soluções práticas e confiáveis para controle remoto, temporização e eficiência operacional.</p>
+              <strong>Acabamento e Segurança</strong>
+              <p>Execução limpa, identificação de circuitos e testes completos de continuidade e proteção antes da entrega.</p>
             </div>
           </li>
         </ul>
       </div>
     </section>
 
+    <!-- Galeria de Obras Realizadas com Legendas Técnicas -->
     <section id="obras" class="section section-light">
       <div class="container">
-        <div class="section-header">
-          <span class="eyebrow"><span class="chevron">&gt;&gt;&gt;</span> Portfólio</span>
-          <h2>Obras Realizadas</h2>
+        <div class="section-header section-header-split">
+          <div>
+            <div class="eyebrow">
+              <span class="chevron">&gt;&gt;&gt;</span>
+              <span>PORTFÓLIO TÉCNICO</span>
+            </div>
+            <h2>Obras Realizadas</h2>
+          </div>
+          <a id="gallery-instagram-link" href="#contato" target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark">
+            Mais obras no Instagram
+          </a>
         </div>
 
         <div class="gallery-grid">
           <figure class="gallery-item">
             <div class="gallery-thumb">
-              <img src="img/obras/obra-1.jpg" alt="Montagem de quadro de distribuição e proteções" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+              <img src="obra-1.jpg" alt="Quadro de Distribuição e Proteção DPS/IDR" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
               <div class="gallery-placeholder" style="display: none;">
-                <strong>&gt;&gt;&gt; Foto 01 (img/obras/obra-1.jpg)</strong>
-                <span>Adicione a imagem na pasta img/obras/</span>
+                <strong>OBRA 01 &gt;&gt;&gt;</strong>
+                <span>Adicione a foto obra-1.jpg na pasta raiz</span>
               </div>
             </div>
             <figcaption>
-              <strong>Quadros de Distribuição e Proteção</strong>
-              <span>Montagem organizada com disjuntores, DPS e IDR conforme NBR 5410.</span>
+              <span class="gallery-meta">BAIXA TENSÃO • GUAPORÉ/RS • NBR 5410</span>
+              <strong>Quadro de Distribuição e Proteção</strong>
+              <span>Montagem de QDC com barramento pente, IDR geral, DPS coordenados e identificação integral de circuitos.</span>
             </figcaption>
           </figure>
 
           <figure class="gallery-item">
             <div class="gallery-thumb">
-              <img src="img/obras/obra-2.jpg" alt="Automação e acionamento inteligente" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+              <img src="obra-2.jpg" alt="Sistema de Automação e Acionamento Remoto" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
               <div class="gallery-placeholder" style="display: none;">
-                <strong>&gt;&gt;&gt; Foto 02 (img/obras/obra-2.jpg)</strong>
-                <span>Adicione a imagem na pasta img/obras/</span>
+                <strong>OBRA 02 &gt;&gt;&gt;</strong>
+                <span>Adicione a foto obra-2.jpg na pasta raiz</span>
               </div>
             </div>
             <figcaption>
-              <strong>Automação e Acionamentos</strong>
-              <span>Controle automatizado via Wi-Fi, temporizadores e painéis dedicados.</span>
+              <span class="gallery-meta">AUTOMAÇÃO • GUAPORÉ/RS • CONTROLE WI-FI</span>
+              <strong>Automação de Acesso e Iluminação</strong>
+              <span>Acionamento automatizado com relés inteligentes, botoeira local, fonte dedicada 24V e caixa hermética.</span>
             </figcaption>
           </figure>
 
           <figure class="gallery-item">
             <div class="gallery-thumb">
-              <img src="img/obras/obra-3.jpg" alt="Implementação de cerca elétrica e aterramento" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+              <img src="obra-3.jpg" alt="Infraestrutura Elétrica e Perímetro Rural" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
               <div class="gallery-placeholder" style="display: none;">
-                <strong>&gt;&gt;&gt; Foto 03 (img/obras/obra-3.jpg)</strong>
-                <span>Adicione a imagem na pasta img/obras/</span>
+                <strong>OBRA 03 &gt;&gt;&gt;</strong>
+                <span>Adicione a foto obra-3.jpg na pasta raiz</span>
               </div>
             </div>
             <figcaption>
-              <strong>Cercas Elétricas e Infraestrutura</strong>
-              <span>Instalação em campo com isoladores, cabeamento e aterramento técnico.</span>
+              <span class="gallery-meta">INFRAESTRUTURA &amp; SPDA • REGIÃO • NBR 5419</span>
+              <strong>Aterramento e Proteção Perimetral</strong>
+              <span>Dimensionamento e implantação de sistema de aterramento, cerca elétrica rural e iluminação externa.</span>
             </figcaption>
           </figure>
         </div>
       </div>
     </section>
 
-    <section id="orcamento" class="section section-light" style="border-top: 1px solid var(--gray-200);">
+    <!-- Contato -->
+    <section id="contato" class="section section-light section-contact-border">
       <div class="container contact-grid">
         <div>
-          <span class="eyebrow"><span class="chevron">&gt;&gt;&gt;</span> Atendimento</span>
-          <h2>Solicite seu Orçamento</h2>
+          <div class="eyebrow">
+            <span class="chevron">&gt;&gt;&gt;</span>
+            <span>ATENDIMENTO</span>
+          </div>
+          <h2>Solicite seu Orçamento Técnico</h2>
           <p class="contact-desc">
-            Preencha os dados ao lado com o seu município e o serviço desejado. Nossa equipe receberá as informações diretamente pelo WhatsApp para agilizar o atendimento.
+            Entre em contato diretamente pelo WhatsApp ou preencha o formulário ao lado para iniciar o levantamento do seu projeto ou instalação.
           </p>
 
           <div class="contact-info">
-            <a href="#orcamento" id="link-whatsapp" data-phone="5554999163244" class="contact-item">
-              <span class="contact-icon" aria-hidden="true">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-              </span>
-              <span>(54) 99916-3244</span>
+            <a id="contact-whatsapp-link" href="#contato" target="_blank" rel="noopener noreferrer" class="contact-item">
+              <span class="contact-icon">&gt;&gt;</span>
+              <span>WhatsApp: (54) 99916-3244</span>
             </a>
-
             <a href="mailto:vetor.eletrica.automacao@gmail.com" class="contact-item">
-              <span class="contact-icon" aria-hidden="true">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-              </span>
+              <span class="contact-icon">@</span>
               <span>vetor.eletrica.automacao@gmail.com</span>
             </a>
-
-            <a href="#orcamento" id="link-instagram" data-instagram="vetorengenharia.eletrica" class="contact-item">
-              <span class="contact-icon" aria-hidden="true">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
-              </span>
-              <span>Instagram (@vetorengenharia.eletrica)</span>
+            <a id="contact-instagram-link" href="#contato" target="_blank" rel="noopener noreferrer" class="contact-item">
+              <span class="contact-icon">IG</span>
+              <span>@vetor.eletrica.automacao</span>
             </a>
-
-            <div class="contact-item">
-              <span class="contact-icon" aria-hidden="true">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
-              </span>
-              <span>Guaporé e Região — RS</span>
-            </div>
           </div>
         </div>
 
-        <form id="form-orcamento" class="contact-form">
-          <h3>Enviar pelo WhatsApp</h3>
+        <form id="contact-form" class="contact-form">
+          <h3>Enviar Solicitação</h3>
 
-          <label for="nome">Nome / Empresa</label>
-          <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required>
+          <label for="nome">Nome Completo</label>
+          <input type="text" id="nome" name="nome" placeholder="Seu nome" required />
 
-          <label for="municipio">Município / Cidade</label>
-          <input type="text" id="municipio" name="municipio" placeholder="Ex: Guaporé - RS" required>
+          <label for="municipio">Município / Cidade da Obra</label>
+          <input type="text" id="municipio" name="municipio" placeholder="Ex.: Guaporé - RS" required />
 
           <label for="servico">Tipo de Serviço</label>
           <select id="servico" name="servico" required>
-            <option value="" disabled selected>Selecione uma opção</option>
-            <option value="Instalação ou Reforma Elétrica">Instalação ou Reforma Elétrica</option>
-            <option value="Automação e Acionamentos">Automação e Acionamentos</option>
-            <option value="Cerca Elétrica">Cerca Elétrica</option>
-            <option value="Projeto Elétrico ou Laudo">Projeto Elétrico ou Laudo</option>
-            <option value="SPDA e Aterramento">SPDA e Aterramento</option>
-            <option value="Manutenção Elétrica">Manutenção Elétrica</option>
-            <option value="Outro">Outro</option>
+            <option value="Projeto Elétrico">Projeto Elétrico (NBR 5410)</option>
+            <option value="Automação Residencial ou Rural">Automação Residencial ou Rural</option>
+            <option value="SPDA e Aterramento">SPDA e Aterramento (NBR 5419)</option>
+            <option value="Montagem de Quadros Elétricos">Montagem de Quadros Elétricos</option>
+            <option value="Cerca Elétrica e Segurança">Cerca Elétrica e Segurança</option>
+            <option value="Laudo Técnico / ART">Laudo Técnico / ART</option>
           </select>
 
-          <label for="detalhes">Detalhes do Projeto</label>
-          <textarea id="detalhes" name="detalhes" rows="4" placeholder="Descreva brevemente o que você precisa..." required></textarea>
+          <label for="mensagem">Detalhes do Projeto</label>
+          <textarea id="mensagem" name="mensagem" rows="4" placeholder="Descreva brevemente sua necessidade..." required></textarea>
 
-          <button type="submit" class="btn btn-primary btn-block">Enviar pelo WhatsApp</button>
+          <button type="submit" class="btn btn-primary btn-block">Enviar via WhatsApp</button>
         </form>
       </div>
     </section>
   </main>
 
+  <!-- Rodapé -->
   <footer class="footer">
     <div class="container footer-content">
       <div class="footer-brand">
-        <img src="img/logo-vetor.jpeg" alt="Vetor Engenharia Elétrica e Automação" class="footer-logo">
-        <div>
+        <a href="#inicio" class="footer-logo-link" aria-label="Início - Vetor Engenharia">
+          <img src="Logo Vetor - black.jpeg" alt="Vetor Engenharia Elétrica e Automação" class="footer-logo" />
+        </a>
+        <div class="footer-copy">
           <strong>Vetor Engenharia Elétrica e Automação</strong>
-          <p>Energia para transformar. Tecnologia para avançar.</p>
+          <span>Eng. Eletricista Juliano Elbri Pergher • CREA-RS</span>
+          <span>&copy; 2026 Todos os direitos reservados.</span>
         </div>
       </div>
 
       <div class="footer-links">
-        <a href="#orcamento" id="footer-instagram" data-instagram="vetorengenharia.eletrica" aria-label="Instagram da Vetor Engenharia">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
-          <span>Instagram</span>
-        </a>
-        <a href="#orcamento" id="footer-whatsapp" data-phone="5554999163244">WhatsApp</a>
-        <a href="#inicio">Topo</a>
+        <a id="footer-instagram-link" href="#contato" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a id="footer-whatsapp-link" href="#contato" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        <a href="#inicio">Topo &uarr;</a>
       </div>
     </div>
   </footer>
 
-  <script src="js/script.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
