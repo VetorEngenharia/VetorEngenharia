@@ -285,6 +285,48 @@ body {
   line-height: 1.3;
 }
 
+/* Faixa de Dados de Autoridade (inspiração Efall + Eng. Francisco Vargas) */
+.authority-strip {
+  background: var(--gray-900);
+  border-bottom: 1px solid var(--gray-800);
+  padding: 36px 0;
+}
+
+.authority-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.authority-item {
+  border-left: 2px solid var(--white);
+  padding: 4px 0 4px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.authority-kicker {
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--gray-400);
+}
+
+.authority-value {
+  font-size: 1.25rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--white);
+  line-height: 1.2;
+}
+
+.authority-label {
+  font-size: 0.85rem;
+  color: #c8c8c8;
+  line-height: 1.45;
+}
+
 /* Sections */
 .section {
   padding: 88px 0;
@@ -302,6 +344,14 @@ body {
 
 .section-header {
   margin-bottom: 44px;
+}
+
+.section-header-split {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
 }
 
 .section-header h2 {
@@ -489,20 +539,31 @@ body {
 }
 
 .gallery-item figcaption {
-  padding: 16px 18px;
+  padding: 18px 20px;
+}
+
+.gallery-meta {
+  display: block;
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--gray-700);
+  margin-bottom: 6px;
 }
 
 .gallery-item figcaption strong {
   display: block;
-  font-size: 1rem;
+  font-size: 1.02rem;
   color: var(--black);
-  margin-bottom: 4px;
+  margin-bottom: 6px;
 }
 
-.gallery-item figcaption span {
+.gallery-item figcaption span:last-child {
   display: block;
   font-size: 0.88rem;
   color: #4a4a4a;
+  line-height: 1.5;
 }
 
 /* Contact (sobre fundo claro #FEFEFE) */
@@ -665,6 +726,7 @@ body {
     grid-template-columns: 1fr;
   }
 
+  .authority-grid,
   .cards-grid,
   .features-list {
     grid-template-columns: repeat(2, 1fr);
@@ -693,6 +755,7 @@ body {
     display: flex;
   }
 
+  .authority-grid,
   .cards-grid,
   .features-list {
     grid-template-columns: 1fr;
