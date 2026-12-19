@@ -1,0 +1,143 @@
+:root {
+    --black: #000000;
+    --white: #FEFEFE;
+    --gray-900: #111111;
+    --gray-800: #1d1d1d;
+    --gray-700: #333333;
+    --gray-400: #8a8a8a;
+    --gray-200: #e5e5e5;
+    --max-width: 1140px;
+    --radius: 8px;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Rubik", -apple-system, sans-serif;
+    background-color: var(--black);
+    color: var(--white);
+    line-height: 1.6;
+}
+
+.container {
+    width: 100%;
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+.header {
+    position: sticky;
+    top: 0;
+    background: var(--black);
+    border-bottom: 1px solid var(--gray-800);
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 92px;
+}
+
+.brand {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--white);
+    text-decoration: none;
+    letter-spacing: 0.1em;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 26px;
+}
+
+.nav a:not(.btn) {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.btn {
+    padding: 12px 24px;
+    border-radius: var(--radius);
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    border: 1px solid var(--white);
+}
+
+.btn-primary {
+    background: var(--white);
+    color: var(--black);
+}
+
+.btn-outline {
+    background: transparent;
+    color: var(--white);
+}
+
+.hero {
+    padding: 96px 0 112px;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 48px;
+    align-items: center;
+}
+
+.eyebrow {
+    font-size: 0.82rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    margin-bottom: 16px;
+    display: inline-flex;
+    gap: 8px;
+}
+
+.chevron {
+    font-weight: 800;
+}
+
+.hero h1 {
+    font-size: clamp(2.2rem, 4.5vw, 3.6rem);
+    font-weight: 800;
+    line-height: 1.08;
+    margin-bottom: 24px;
+}
+
+.hero-subtitle {
+    font-size: 1.08rem;
+    color: #d4d4d4;
+    margin-bottom: 36px;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 14px;
+}
+
+.vector-card {
+    border: 1px solid var(--gray-700);
+    background: var(--black);
+    border-radius: 14px;
+    padding: 36px 32px;
+    min-height: 330px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.big-chevron {
+    font-size: 2.5rem;
+    font-weight: 800;
+}
